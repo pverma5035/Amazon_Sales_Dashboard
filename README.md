@@ -13,10 +13,7 @@ This project presents an interactive Amazon Sales Dashboard created using Micros
 - DAX
 - Data Visualization
 - Data Analysis
-
-## Project File
-[Download Power BI Dashboard](amazon-dashboard.pbix)
-
+- 
 ## Key Features
 - Sales Performance Analysis
 - Product Analysis
